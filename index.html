@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto STEM 4 | Calidad del Aire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <span class="tag">PROYECTO STEM 4</span>
+
+        <h1>Monitoreo de la Calidad del Aire</h1>
+
+        <p>
+            Análisis de la contaminación atmosférica y propuesta
+            de mejora ambiental
+        </p>
+
+        <button class="main-button" onclick="mostrarProyecto()">
+            Explorar proyecto
+        </button>
+    </div>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#datos">Datos</a>
+    <a href="#analisis">Análisis</a>
+    <a href="#propuesta">Propuesta</a>
+</nav>
+
+<main id="inicio">
+
+    <section class="hero container">
+
+        <div>
+            <span class="badge">🌱 Ciencia ciudadana</span>
+
+            <h2>¿Qué calidad tiene el aire en nuestra comunidad?</h2>
+
+            <p>
+                Este proyecto utiliza observación, registro y análisis
+                de datos para estudiar posibles factores de contaminación
+                del aire.
+            </p>
+        </div>
+
+        <div class="air-card">
+            <div class="air-icon">🌤️</div>
+            <h3>Monitoreo ambiental</h3>
+            <p>Observación de humo, polvo, olores y tráfico.</p>
+        </div>
+
+    </section>
+
+    <section class="section container">
+
+        <h2>Pregunta guía</h2>
+
+        <div class="question">
+            <p>
+                <strong>
+                    ¿Qué calidad tiene el aire en nuestra comunidad
+                    y cómo podemos mejorarla?
+                </strong>
+            </p>
+        </div>
+
+    </section>
+
+    <section class="section container" id="datos">
+
+        <h2>📊 Datos del monitoreo</h2>
+
+        <p>
+            Selecciona un día para consultar las observaciones registradas.
+        </p>
+
+        <div class="day-buttons">
+            <button onclick="mostrarDia(1)">Día 1</button>
+            <button onclick="mostrarDia(2)">Día 2</button>
+            <button onclick="mostrarDia(3)">Día 3</button>
+            <button onclick="mostrarDia(4)">Día 4</button>
+            <button onclick="mostrarDia(5)">Día 5</button>
+        </div>
+
+        <div id="resultadoDia" class="result-box">
+            Selecciona un día para ver sus datos.
+        </div>
+
+    </section>
+
+    <section class="section container">
+
+        <h2>📈 Frecuencia de los factores</h2>
+
+        <p>
+            Selecciona un factor para consultar su frecuencia.
+        </p>
+
+        <div class="factor-buttons">
+            <button onclick="mostrarFactor('trafico')">
+                🚗 Tráfico
+            </button>
+
+            <button onclick="mostrarFactor('polvo')">
+                🌫️ Polvo
+            </button>
+
+            <button onclick="mostrarFactor('humo')">
+                💨 Humo
+            </button>
+
+            <button onclick="mostrarFactor('olores')">
+                👃 Olores
+            </button>
+        </div>
+
+        <div class="chart-card">
+
+            <h3 id="factorTitulo">
+                Selecciona un factor
+            </h3>
+
+            <div class="chart-bar">
+                <div id="chartFill"></div>
+            </div>
+
+            <p id="factorTexto">
+                Aquí aparecerá la información.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="section container">
+
+        <h2>🌫️ Indicador de calidad del aire</h2>
+
+        <p>
+            Selecciona una condición para observar una interpretación general.
+        </p>
+
+        <div class="quality-buttons">
+
+            <button onclick="calidadAire('buena')">
+                Buena
+            </button>
+
+            <button onclick="calidadAire('moderada')">
+                Moderada
+            </button>
+
+            <button onclick="calidadAire('mala')">
+                Mala
+            </button>
+
+        </div>
+
+        <div id="qualityResult" class="quality-result">
+            Selecciona una opción.
+        </div>
+
+    </section>
+
+    <section class="section container" id="analisis">
+
+        <h2>🔎 Análisis científico</h2>
+
+        <div class="cards">
+
+            <article class="card">
+                <h3>🚗 Tráfico vehicular</h3>
+
+                <p>
+                    Fue uno de los factores observados con mayor frecuencia
+                    durante el período de monitoreo.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>🌫️ Polvo</h3>
+
+                <p>
+                    Presentó una presencia frecuente y alcanzó un nivel alto
+                    durante una de las observaciones.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>💨 Humo</h3>
+
+                <p>
+                    Su presencia fue variable y se registraron niveles
+                    bajos y medios.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>👃 Olores</h3>
+
+                <p>
+                    Los olores fuertes fueron registrados con menor frecuencia.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="section container" id="propuesta">
+
+        <h2>🌱 Propuesta ambiental</h2>
+
+        <div class="proposal">
+
+            <span class="badge">RESPIRA LIMPIO</span>
+
+            <h3>“Respira limpio, cuida tu comunidad”</h3>
+
+            <p>
+                Selecciona una acción para conocer cómo puede contribuir
+                al cuidado del aire.
+            </p>
+
+            <div class="proposal-buttons">
+
+                <button onclick="mostrarPropuesta('basura')">
+                    🗑️ Residuos
+                </button>
+
+                <button onclick="mostrarPropuesta('transporte')">
+                    🚲 Transporte
+                </button>
+
+                <button onclick="mostrarPropuesta('limpieza')">
+                    🧹 Limpieza
+                </button>
+
+                <button onclick="mostrarPropuesta('areas')">
+                    🌳 Áreas verdes
+                </button>
+
+            </div>
+
+            <div id="proposalResult" class="proposal-result">
+                Selecciona una acción.
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section container">
+
+        <h2>📌 Conclusiones</h2>
+
+        <div class="conclusion">
+
+            <p>
+                El monitoreo permitió identificar diferentes factores que
+                pueden influir en la calidad del aire de la comunidad.
+            </p>
+
+            <p>
+                El tráfico vehicular y el polvo fueron los factores observados
+                con mayor frecuencia durante el período registrado.
+            </p>
+
+            <p>
+                El uso de herramientas digitales permitió organizar,
+                analizar y presentar la información de una manera clara.
+            </p>
+
+            <p>
+                Finalmente, la propuesta ambiental demuestra que pequeñas
+                acciones comunitarias pueden contribuir al cuidado del aire.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <strong>Proyecto STEM 4</strong>
+
+    <p>
+        Monitoreo de la Calidad del Aire en Nuestra Comunidad
+    </p>
+
+    <p>
+        9.º grado
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

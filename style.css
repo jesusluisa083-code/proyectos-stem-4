@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f7f5;
+    color: #24352c;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #123d31, #398365);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.tag {
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+header p {
+    font-size: 19px;
+}
+
+/* BOTONES */
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+.main-button {
+    margin-top: 25px;
+    padding: 14px 28px;
+    border-radius: 30px;
+    background: white;
+    color: #24553f;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* NAV */
+
+nav {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+nav a {
+    text-decoration: none;
+    color: #24553f;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+/* SECCIONES */
+
+.section {
+    padding: 60px 0;
+}
+
+.section h2 {
+    color: #24553f;
+    font-size: 31px;
+    margin-bottom: 20px;
+}
+
+/* HERO */
+
+.hero {
+    padding-top: 70px;
+    padding-bottom: 70px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.badge {
+    display: inline-block;
+    background: #d5eadc;
+    color: #24553f;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.air-card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.air-icon {
+    font-size: 65px;
+}
+
+/* PREGUNTA */
+
+.question {
+    background: white;
+    padding: 30px;
+    border-left: 6px solid #398365;
+    border-radius: 12px;
+    font-size: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+/* BOTONES DE DATOS */
+
+.day-buttons,
+.factor-buttons,
+.quality-buttons,
+.proposal-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.day-buttons button,
+.factor-buttons button,
+.quality-buttons button,
+.proposal-buttons button {
+    background: #398365;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* RESULTADOS */
+
+.result-box,
+.chart-card,
+.quality-result,
+.proposal-result,
+.conclusion {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.result-box {
+    min-height: 120px;
+}
+
+.result-box strong {
+    color: #24553f;
+}
+
+/* GRÁFICO */
+
+.chart-card {
+    margin-top: 20px;
+}
+
+.chart-bar {
+    height: 40px;
+    background: #e0e9e3;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+#chartFill {
+    width: 0%;
+    height: 100%;
+    background: #398365;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 15px;
+    font-weight: bold;
+    transition: width 0.8s ease;
+}
+
+/* CALIDAD */
+
+.quality-result {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    min-height: 80px;
+}
+
+/* TARJETAS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #24553f;
+    margin-bottom: 10px;
+}
+
+/* PROPUESTA */
+
+.proposal {
+    background: #dfeee4;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.proposal h3 {
+    color: #24553f;
+    font-size: 28px;
+    margin: 20px 0;
+}
+
+.proposal-result {
+    margin-top: 20px;
+    min-height: 90px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #123d31;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
